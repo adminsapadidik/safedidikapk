@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SafeDidik" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/emerald_container_light</item>
+        <item name="colorOnPrimaryContainer">@color/emerald_on_container_light</item>
+
+        <item name="colorSecondary">@color/gold_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/emerald_soft_bg</item>
+        <item name="colorOnSecondaryContainer">@color/emerald_soft_text</item>
+
+        <item name="android:colorBackground">@color/slate_bg_light</item>
+        <item name="colorSurface">@color/slate_surface_light</item>
+        <item name="colorOnSurface">@color/slate_ink_light</item>
+        <item name="colorSurfaceVariant">@color/slate_surface_variant_light</item>
+        <item name="colorOnSurfaceVariant">@color/slate_muted_light</item>
+        <item name="colorOutline">@color/slate_outline_light</item>
+        <item name="colorError">@color/status_error_light</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.SafeDidik.MaterialAlertDialog</item>
+    </style>
+
+    <style name="ThemeOverlay.SafeDidik.MaterialAlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.SafeDidik.Dialog</item>
+    </style>
+
+    <style name="ShapeAppearance.SafeDidik.Dialog" parent="ShapeAppearance.Material3.Corner.ExtraLarge">
+        <item name="cornerSize">20dp</item>
+    </style>
+</resources>

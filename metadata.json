@@ -1,0 +1,5 @@
+{
+  "name": "SafeDidik",
+  "description": "Fondasi proyek Android Studio (Kotlin) dan engine kiosk hardware BYOD anti-lag untuk aplikasi ujian SafeDidik APK (SapaDidik).",
+  "requestFramePermissions": []
+}

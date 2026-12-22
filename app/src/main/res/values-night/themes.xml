@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SafeDidik" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/emerald_primary_light</item>
+        <item name="colorOnPrimary">@color/slate_bg_dark</item>
+        <item name="colorPrimaryContainer">@color/emerald_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/emerald_on_container_dark</item>
+
+        <item name="colorSecondary">@color/gold_accent_light</item>
+        <item name="colorOnSecondary">@color/slate_bg_dark</item>
+        <item name="colorSecondaryContainer">@color/emerald_soft_bg</item>
+        <item name="colorOnSecondaryContainer">@color/emerald_soft_text</item>
+
+        <item name="android:colorBackground">@color/slate_bg_dark</item>
+        <item name="colorSurface">@color/slate_surface_dark</item>
+        <item name="colorOnSurface">@color/slate_ink_dark</item>
+        <item name="colorSurfaceVariant">@color/slate_surface_variant_dark</item>
+        <item name="colorOnSurfaceVariant">@color/slate_muted_dark</item>
+        <item name="colorOutline">@color/slate_outline_dark</item>
+        <item name="colorError">@color/status_error_dark</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.SafeDidik.MaterialAlertDialog</item>
+    </style>
+</resources>
